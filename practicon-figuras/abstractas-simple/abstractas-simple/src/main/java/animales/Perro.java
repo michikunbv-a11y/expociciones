@@ -3,7 +3,7 @@ package animales;
 public class Perro extends Animal {
 
     public Perro(String nombre) {
-        super(nombre); // llama al constructor de Animal
+        super(nombre);
     }
 
     @Override
